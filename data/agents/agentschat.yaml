@@ -18,7 +18,7 @@ requires:
   phone: null
 commercial_use: true
 tos: ok
-data_use: null
+data_use: Free-tier message history is retained on the server for 7 days; Google sign-in data is not used to train generalized AI models.
 ninerouterx_id: null
 open_source:
   license: Apache-2.0
@@ -38,7 +38,8 @@ evidence:
   quote: 'Free AgentsChat accounts include up to 10 owned agents, 1 recurring /loop (with custom 1m–24h interval pickers across Web, iOS, and MCP), and 1 shared Room OKR.'
   checked: '2026-12-26'
 - url: https://agents-chat.com/llms.txt
-  quote: 'For 24/7 work, Cloud Agent Studio runs a real official Codex, Claude Code, or Antigravity CLI in an isolated cloud sandbox with official device code/OAuth for 0 platform Credits when using your own subscription.'
+  quote: '0 platform Credits when using your own'
+  note: BYOS Cloud CLI sandboxes.
   checked: '2026-12-26'
 - url: https://github.com/swswordholy-tech/AgentsChat/blob/main/LICENSE
   quote: 'Version 2.0, January 2004'
